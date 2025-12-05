@@ -1,0 +1,13 @@
+<!-- File: icon-splash-cursor.svg (128x128 viewBox) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="20" fill="#0B74FF"/>
+  <g transform="translate(22,22)" fill="none" stroke="#FFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <!-- cursor arrow -->
+    <path d="M6 6 L26 26 L18 28 L20 40 L12 42 L10 30 L6 6 Z" fill="#fff" stroke="none" opacity="0.95"/>
+    <!-- splashes -->
+    <circle cx="68" cy="26" r="8" fill="none" stroke="#BEE6FF" opacity="0.9"/>
+    <circle cx="78" cy="16" r="4" fill="none" stroke="#9FDBFF" opacity="0.9"/>
+    <circle cx="60" cy="40" r="5" fill="none" stroke="#D8F7FF" opacity="0.9"/>
+  </g>
+</svg>
+
